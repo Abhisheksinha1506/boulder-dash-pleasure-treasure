@@ -1,5 +1,7 @@
 # Boulder Dash: Pleasure Treasure
 
+![Concept art: A digger dives for a gem as boulders tumble through a tunnel carved in gem-studded earth.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Boulder Dash: Pleasure
 Treasure**, a Boulder Dash clone demo that survives only as
 an installer filename — `BDTPSetup.exe` — in the supplied
