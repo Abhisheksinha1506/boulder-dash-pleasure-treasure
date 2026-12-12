@@ -1,5 +1,5 @@
 'use strict';
-// Boulder Dash: Pleasure Treasure — canvas renderer.
+// Gem Burrow Digger — canvas renderer.
 const RENDER = (() => {
   const VW = 660, VH = 600;
 
@@ -88,11 +88,11 @@ const RENDER = (() => {
     ctx.fillStyle = '#0b0d12'; ctx.fillRect(0, 0, vw, vh);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#8d6e63'; ctx.font = 'bold 42px monospace';
-    ctx.fillText('BOULDER DASH', vw / 2, vh / 2 - 70);
+    ctx.fillText('GEM BURROW DIGGER', vw / 2, vh / 2 - 70);
     ctx.fillStyle = '#69f0ae'; ctx.font = 'bold 20px monospace';
-    ctx.fillText('PLEASURE TREASURE', vw / 2, vh / 2 - 40);
+    ctx.fillText('SIX CAVES', vw / 2, vh / 2 - 40);
     ctx.fillStyle = '#999'; ctx.font = '15px monospace';
-    ctx.fillText('fan tribute — installer-only survivor (BDTPSetup.exe)', vw / 2, vh / 2 - 8);
+    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 8);
     ctx.fillText('ARROWS/WASD move · dig dirt · push boulders · reach the exit', vw / 2, vh / 2 + 22);
     ctx.fillStyle = '#666'; ctx.font = '14px monospace';
     ctx.fillText('ENTER start · gems +50 · crushed foes +1000', vw / 2, vh / 2 + 50);

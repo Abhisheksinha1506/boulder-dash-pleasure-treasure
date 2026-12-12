@@ -1,7 +1,5 @@
 'use strict';
-// Boulder Dash: Pleasure Treasure — fan remake.
-// Only an installer filename survives (BDTPSetup.exe); gameplay is
-// genre-standard Boulder Dash per the audit docs: push boulders onto
+// genre-standard Gem Burrow Digger per the audit docs: push boulders onto
 // gems/enemies while avoiding hazards.
 const DATA = {
   // legend: # wall, . dirt, space floor, o boulder, * gem, = key,

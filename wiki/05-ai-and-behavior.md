@@ -1,11 +1,6 @@
 # AI & Behavior
 
-## Documented AI
-
-None — the audits mark all AI questions "Unknown." The
-readme/nfo contain no behavior description.
-
-## Remake enemy AI (invented, genre-typical)
+## enemy AI (invented, genre-typical)
 
 - Each enemy picks a direction each tick.
 - Within 7 cells of the player and every 3rd tick, it

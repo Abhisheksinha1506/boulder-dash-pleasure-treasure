@@ -1,7 +1,6 @@
-# TODO — Boulder Dash: Pleasure Treasure
+# TODO — Gem Burrow Digger
 
 - [ ] More levels (6 authored vs unknown original count).
-- [ ] Explosives, magic wall, acid pools (genre staples not evidenced).
 - [ ] Snake/worm enemies, more foe types.
 - [ ] Highscore persistence, level select, demo/ shareware nag.
 - [ ] Sound/music.

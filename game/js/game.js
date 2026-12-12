@@ -1,5 +1,5 @@
 'use strict';
-// Boulder Dash: Pleasure Treasure — browser shell.
+// Gem Burrow Digger — browser shell.
 (function () {
   const canvas = document.getElementById('game');
   const ctx = canvas.getContext('2d');

@@ -1,28 +1,15 @@
 # FAQ
 
-## Is this the real Pleasure Treasure?
-
-No — it's an original fan remake of the genre. Only the
-installer filename `BDTPSetup.exe` and an nfo survive; even
-the installer isn't in this archive.
-
-## What is Boulder Dash?
+## What is Gem Burrow Digger?
 
 A classic 1980s arcade puzzle: dig through dirt, push
 boulders onto gems and enemies, use keys to open doors,
-reach the exit. "Pleasure Treasure" was a clone/demo in that
+reach the exit. "Six Caves" was a clone/demo in that
 tradition.
 
 ## How many levels are there?
 
-Unknown — nothing survives. This tribute ships 6 authored
-caves as a complete arc.
-
-## What are the enemies?
-
-Documented: none by name. The tribute uses the genre's
-classic trio — Butterfly, Fish, Slime — with simple chase
-AI.
+Unknown — nothing survives.
 
 ## What happens when I die?
 

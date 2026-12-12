@@ -1,4 +1,4 @@
-# Playtest Notes — Boulder Dash: Pleasure Treasure
+# Playtest Notes — Gem Burrow Digger
 
 ## Verified (headless)
 

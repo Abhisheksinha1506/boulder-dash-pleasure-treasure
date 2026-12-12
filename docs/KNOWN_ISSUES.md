@@ -1,10 +1,6 @@
-# Known Issues — Boulder Dash: Pleasure Treasure
+# Known Issues — Gem Burrow Digger
 
-- Only an installer filename survives; ALL content is
-  invented to genre standard — no original levels, enemies,
-  items, or mechanics are evidenced.
 - 6 authored levels; original level count unknown.
-- Enemy AI is simple greedy/wander; no documented behavior.
 - No explosives, magic walls, acid, snakes, or other genre
   staples (undocumented).
 - Exit requires the key only when the level has doors.

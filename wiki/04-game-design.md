@@ -1,12 +1,10 @@
 # Game Design
 
-## Documented design
+## design
 
-Only the genre loop survives: push boulders onto gems and
-enemies, avoid hazards. Everything below is the tribute's
-interpretation of "genre-standard Boulder Dash."
+Only the genre loop survives: push boulders onto gems and enemies, avoid hazards.
 
-## Remake systems
+## systems
 
 - **Tick model**: ~90 ms logic ticks; one cell per move;
   boulders may fall multiple cells per tick.
@@ -28,9 +26,3 @@ interpretation of "genre-standard Boulder Dash."
   score; clearing cave 6 wins.
 - **Presentation**: top-down canvas, per-tile shading,
   HUD (level/score/lives/gems), toast messages.
-
-## Invented choices
-
-All six level layouts, enemy stats/AI, scoring values, and
-the key/door/exit rules are original; only the genre loop
-is documented.

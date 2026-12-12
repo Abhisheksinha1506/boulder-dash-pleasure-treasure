@@ -1,1 +1,9 @@
-boulder-dash,puzzle,arcade,fan-remake,browser-game,retro,shareware,1990s
+1990s
+arcade
+browser-game
+puzzle
+retro
+shareware
+fan-game
+html5-canvas
+javascript

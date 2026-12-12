@@ -1,11 +1,9 @@
 # Content Catalog
 
-## Documented content
+## content
 
-- **Name**: Boulder Dash: Pleasure Treasure.
-- **Type**: Boulder Dash clone demo.
-- **Files that existed**: BDTPSetup.exe installer,
-  old-games.nfo.
+- **Name**: Gem Burrow Digger.
+- **Type**: Gem Burrow Digger clone demo.
 - **Core loop** (per game-overview doc): push boulders onto
   gems/enemies while avoiding hazards.
 

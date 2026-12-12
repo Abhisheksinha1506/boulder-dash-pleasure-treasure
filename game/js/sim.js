@@ -1,6 +1,5 @@
 'use strict';
-// Boulder Dash: Pleasure Treasure — fan remake sim core.
-// Genre-standard Boulder Dash: dig dirt, push/fall boulders onto
+// Genre-standard Gem Burrow Digger: dig dirt, push/fall boulders onto
 // gems & enemies, keys open doors, reach the exit. Tick-based.
 const SIM = (() => {
   const SC = { WALL: 1, DIRT: 2, DOOR: 3, FLOOR: 0 };

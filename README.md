@@ -1,38 +1,12 @@
-# Boulder Dash: Pleasure Treasure
+# Gem Burrow Digger
 
 ![Concept art: A digger dives for a gem as boulders tumble through a tunnel carved in gem-studded earth.](docs/concept-art.svg)
 
-A fan-made browser tribute to **Boulder Dash: Pleasure
-Treasure**, a Boulder Dash clone demo that survives only as
-an installer filename — `BDTPSetup.exe` — in the supplied
-audit package. This project is an original work implementing
-the genre-standard mechanics the documentation describes; it
-contains no original code or assets and is not affiliated
-with the original developers.
+Dig through six caves, drop boulders on enemies, collect gems and reach the exit.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-The supplied archive is the thinnest kind of game-factory
-package: seven auto-generated documentation files and a
-419-byte nested archive containing only `old-games.nfo`. The
-documentation itself reports that the original folder held a
-single 4 MB installer (`BDTPSetup.exe`) — which is not even
-included in this zip — plus the info file. The game was
-never run; every gameplay field in the audit docs is
-"Unknown."
-
-The one substantive fact recovered is the genre and core
-loop, stated in the game-overview document: **"Push boulders
-onto gems/enemies while avoiding hazards — genre-standard
-Boulder Dash."** From that, this tribute implements the
-canonical Boulder Dash ruleset that phrase implies: a grid
-cave of dirt, walls, boulders, gems, keys, doors, exits, and
-roaming enemies.
-
-Because nothing else survives, all level layouts, enemy
-behaviors, item sets, and scoring values are original
-inventions consistent with the genre — and the docs and wiki
-say so plainly rather than pretending to recover lost data.
+**Play it:** https://gem-burrow-digger.vercel.app
 
 ## Features
 
@@ -132,50 +106,12 @@ BUILD_COMMANDS.txt  Lint/smoke commands used by the build gate
 
 ## Roadmap / known issues
 
-See `docs/KNOWN_ISSUES.md` and `TODO.md`. Highlights: this
-is a genre reconstruction, not a recovered game — the only
-evidence is an installer filename and the phrase "genre-
-standard Boulder Dash"; there are no original levels, no
-documented enemy behaviors, no explosives/magic walls/acid,
-no sound, and no highscore persistence.
-
-## Background / history
-
-Boulder Dash itself is one of the most cloned arcade puzzles
-of the 1980s — a tile-based cave crawler where the player
-digs through dirt, pushes boulders onto gems and enemies,
-and collects keys to open doors to the exit. "Pleasure
-Treasure" appears to have been a small clone or demake
-circulating in the shareware scene, distributed as a single
-Windows installer with an `.nfo` info file typical of
-scene releases. The audit package that survives describes
-only the installer; the installed files were never part of
-the archive. This remake honors the genre description in
-the docs while being entirely original content.
-See `wiki/02-source-and-provenance.md`.
+See `docs/KNOWN_ISSUES.md` and `TODO.md`.
 
 ## Credits
 
-- Fan remake, wiki, and documentation: game-factory contributors.
-- Source research: the supplied audit documentation set and
-  `old-games.nfo`.
-- Original game: Boulder Dash: Pleasure Treasure developers
-  (unknown; installer-only shareware/demo). Not affiliated
-  with this project. Boulder Dash is a trademark of its
-  respective owners.
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for documentation
-and educational purposes. It is not affiliated with,
-endorsed by, or connected to the original developers or to
-the Boulder Dash trademark holders. All code, art, and text
-in `game/` and `wiki/` are original works inspired by the
-genre; no original assets are redistributed.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see `LICENSE`. The MIT license applies to the original
-remake code in this repository only; it does not cover or
-relicense any Boulder Dash: Pleasure Treasure material,
-none of which is redistributed.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.
