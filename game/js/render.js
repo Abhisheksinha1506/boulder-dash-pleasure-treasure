@@ -92,7 +92,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#69f0ae'; ctx.font = 'bold 20px monospace';
     ctx.fillText('SIX CAVES', vw / 2, vh / 2 - 40);
     ctx.fillStyle = '#999'; ctx.font = '15px monospace';
-    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 8);
+    ctx.fillText('Dig deep. Mind the boulders.', vw / 2, vh / 2 - 8);
     ctx.fillText('ARROWS/WASD move · dig dirt · push boulders · reach the exit', vw / 2, vh / 2 + 22);
     ctx.fillStyle = '#666'; ctx.font = '14px monospace';
     ctx.fillText('ENTER start · gems +50 · crushed foes +1000', vw / 2, vh / 2 + 50);

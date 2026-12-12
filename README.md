@@ -4,7 +4,7 @@
 
 Dig through six caves, drop boulders on enemies, collect gems and reach the exit.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://gem-burrow-digger.vercel.app
 

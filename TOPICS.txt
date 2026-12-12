@@ -4,6 +4,5 @@ browser-game
 puzzle
 retro
 shareware
-fan-game
 html5-canvas
 javascript
